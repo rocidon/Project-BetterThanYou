@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 762f8d3effb103a4ea25d6cb7ff05acc, type: 3}
+  m_Name: Unarmed_Parry
+  m_EditorClassIdentifier: Assembly-CSharp::ClaudeScript.ParryData
+  frontAngle: 120
+  parryEffect: {fileID: 4404024906403237084, guid: 89a6169cbb4413b4ab3999b29f73385e, type: 3}
+  parrySound: {fileID: 11400000, guid: 2cf866a1360984b4e9c2c7f1eb077444, type: 2}

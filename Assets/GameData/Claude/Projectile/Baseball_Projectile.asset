@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed1aed8c5a69644590adb498ce0fbfd, type: 3}
+  m_Name: Baseball_Projectile
+  m_EditorClassIdentifier: Assembly-CSharp::ClaudeScript.ProjectileData
+  trajectory: 0
+  speed: 25
+  gravity: 9.81
+  effectiveRange: 20
+  radius: 0.12
+  maxLifetime: 5
+  visualPrefab: {fileID: 4706753850851472858, guid: ae3efcd89f7683942b876df545a3df17, type: 3}
+  launchStyle: 1
+  strikeBallOffset: {x: 1.15, y: 0.67, z: 0.44}
+  damageOverride: 15
+  staggerPowerOverride: 5
+  hitStartDelay: 0.12
+  lockAimOnStart: 0
+  launchSound: {fileID: 11400000, guid: 181b2d397670fca4a8f288c7735f2be7, type: 2}
+  magazineSize: 1
+  totalCount: 5
+  reloadTime: 0

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed1aed8c5a69644590adb498ce0fbfd, type: 3}
+  m_Name: Stone_Projectile
+  m_EditorClassIdentifier: Assembly-CSharp::ClaudeScript.ProjectileData
+  trajectory: 0
+  speed: 15
+  gravity: 9.81
+  effectiveRange: 15
+  radius: 0.06
+  maxLifetime: 5
+  visualPrefab: {fileID: 4706753850851472858, guid: 9e324a80fa50fe141b3eedc5d2f4681a, type: 3}
+  launchStyle: 0
+  strikeBallOffset: {x: 0, y: 0, z: 0}
+  damageOverride: -1
+  staggerPowerOverride: -1
+  magazineSize: 1
+  totalCount: 10
+  reloadTime: 0.5

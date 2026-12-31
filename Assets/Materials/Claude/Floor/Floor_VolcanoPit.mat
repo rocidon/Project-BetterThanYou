@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Floor_VolcanoPit
+  m_Shader: {fileID: 4800000, guid: dce92725085e3d84992021278321437d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 1
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: dc87b758560076a4fa897e1acf9efb59, type: 3}
+        m_Scale: {x: 6, y: 6}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: b62054a35a6fcfe4fa5415577984b724, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CrackMap:
+        m_Texture: {fileID: 2800000, guid: e98a702beefa36a4d92920ef6b73bdec, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMask:
+        m_Texture: {fileID: 2800000, guid: f6892046c98a37f4494864b62a7e8bb0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MacroMap:
+        m_Texture: {fileID: 2800000, guid: ab4cf7dff065026458cf806250776d88, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoiseMap:
+        m_Texture: {fileID: 2800000, guid: 1bf7d08f9c0a3c948964a74527ef1bc7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 2800000, guid: b93c630d6cc8bdf44a228a56f13e30bc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PitBumpMap:
+        m_Texture: {fileID: 2800000, guid: c8536b8058f737a4db80e585373c087a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PitMap:
+        m_Texture: {fileID: 2800000, guid: d493db1dab2af4b48b684b57fd83dde8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PitOcclusionMap:
+        m_Texture: {fileID: 2800000, guid: a044a94b16466ee4c9faa06b08920822, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BlendEnd: 0.3
+    - _BlendNoiseStrength: 0.3
+    - _BlendStart: 0.05
+    - _BumpScale: 0.5
+    - _CrackLevel: 0.62
+    - _CrackTiling: 10
+    - _CrackWidth: 0.03
+    - _EmissionDepthPower: 1.5
+    - _FlowTiling: 6
+    - _GlowFloor: 0.15
+    - _GlowStartDepth: 0.22
+    - _MacroStrength: 0.5
+    - _MacroTiling: 0.27
+    - _MacroWorldSize: 37
+    - _NoiseTiling: 6
+    - _OcclusionStrength: 1
+    - _PitSmoothness: 0.1
+    - _Smoothness: 0.15
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 4, g: 1.2, b: 0.2, a: 1}
+    - _FlowSpeed: {r: 0, g: -0.02, b: 0, a: 0}
+    - _PitGapColor: {r: 0.24, g: 0.065, b: 0.03, a: 1}
+    - _PitTint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

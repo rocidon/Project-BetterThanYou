@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6ee63f74e96f9f40968e39e530ac8cc, type: 3}
+  m_Name: LaserBeam_Jump
+  m_EditorClassIdentifier: Assembly-CSharp::ClaudeScript.BeamData
+  chargeTime: 0
+  duration: 0.4
+  range: 30
+  thickness: 0.1
+  tickInterval: 0.2
+  tickDamage: 15
+  energyCost: 3
+  pushSpeed: 8
+  pushVertical: 1
+  lookSpeedMultiplier: 0.2
+  visualPrefab: {fileID: 8307555507158249741, guid: f7ddf9bbc160d5440bdace749da80d51, type: 3}
+  visualWidth: 0.08

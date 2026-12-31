@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2ca280cc7d4e154fbb2f0e55218c21e, type: 3}
+  m_Name: Bat_Data
+  m_EditorClassIdentifier: 
+  comboAttacks:
+  - clip: {fileID: 7400000, guid: ec1b37768d6c68e4c98c573aeac72f54, type: 2}
+    damage: 14
+    part: 0
+    canMove: 1
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    comboInputTime: 0.8
+    lockMoveWhileActive: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 5
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 1800546907123701016, guid: d3067e59ee4e975448752eff8f5951cc, type: 3}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 8473121939940137428, guid: 62cfe94470aed3c41a8ebd978a2a8716, type: 3}
+    attackSound: {fileID: 11400000, guid: 26d078c09b127ac4cba6818c49829287, type: 2}
+    hitSound: {fileID: 11400000, guid: b2a4d5ce179c45c40a740b24c6633182, type: 2}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 7320646645965491776, guid: 6c279636b55821d4d869f3b72e95e606, type: 3}
+    wallHitSound: {fileID: 11400000, guid: bf157436e499e6b47b844d2cf0cba5ee, type: 2}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0.07
+  - clip: {fileID: 7400000, guid: 929638e7015b8a6459aef18ff44c6e38, type: 2}
+    damage: 16
+    part: 0
+    canMove: 1
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    comboInputTime: 0
+    lockMoveWhileActive: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 5
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 1800546907123701016, guid: d3067e59ee4e975448752eff8f5951cc, type: 3}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 8473121939940137428, guid: 62cfe94470aed3c41a8ebd978a2a8716, type: 3}
+    attackSound: {fileID: 11400000, guid: 26d078c09b127ac4cba6818c49829287, type: 2}
+    hitSound: {fileID: 11400000, guid: b2a4d5ce179c45c40a740b24c6633182, type: 2}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 11400000, guid: bf157436e499e6b47b844d2cf0cba5ee, type: 2}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0.07
+  specialAttack:
+    clip: {fileID: -203655887218126122, guid: 70187aeae13acbd468796a65eb77012f, type: 3}
+    damage: 20
+    part: 0
+    canMove: 1
+    projectile: {fileID: 11400000, guid: c1203f932b92c48499d2942553c55f6d, type: 2}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 20
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    comboInputTime: 0
+    lockMoveWhileActive: 1
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 15
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 1800546907123701016, guid: d3067e59ee4e975448752eff8f5951cc, type: 3}
+    chargeEffect: {fileID: 7106660965067821517, guid: 84e401d84f5e9ff45a3e07c5be9a93f6, type: 3}
+    hitEffect: {fileID: 1746714413129120044, guid: 87b51afdaaded6541be852791675ee33, type: 3}
+    attackSound: {fileID: 11400000, guid: f8fc51b23d1eaee48892da448d3ac4ce, type: 2}
+    hitSound: {fileID: 11400000, guid: cd5ce99dd5b062349baed8b4afaf30b4, type: 2}
+    chargeSound: {fileID: 11400000, guid: 3d3e8b0f02e29094da1db91fdc8643d3, type: 2}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 7320646645965491776, guid: 6c279636b55821d4d869f3b72e95e606, type: 3}
+    wallHitSound: {fileID: 11400000, guid: bf157436e499e6b47b844d2cf0cba5ee, type: 2}
+    resistanceMultiplier: 1.5
+    staggerMultiplier: 2
+    hitStop: 0.1
+  jumpAttack:
+    clip: {fileID: -2061910772549006292, guid: 0d4dac23bbd6ccd48a7a328b04c7a862, type: 3}
+    damage: 12
+    part: 0
+    canMove: 1
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    comboInputTime: 0
+    lockMoveWhileActive: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 5
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 1800546907123701016, guid: d3067e59ee4e975448752eff8f5951cc, type: 3}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 8473121939940137428, guid: 62cfe94470aed3c41a8ebd978a2a8716, type: 3}
+    attackSound: {fileID: 11400000, guid: 26d078c09b127ac4cba6818c49829287, type: 2}
+    hitSound: {fileID: 11400000, guid: b2a4d5ce179c45c40a740b24c6633182, type: 2}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 11400000, guid: bf157436e499e6b47b844d2cf0cba5ee, type: 2}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0.07
+  jumpSpecialAttack:
+    clip: {fileID: 0}
+    damage: 10
+    part: 0
+    canMove: 1
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    comboInputTime: 0
+    lockMoveWhileActive: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 0
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 0}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    attackSound: {fileID: 0}
+    hitSound: {fileID: 0}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 0}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0
+  mount: 0
+  energyCapacity: 0
+  durabilityCapacity: 100
+  moveSpeedBonus: 0
+  staggerResistance: 6
+  staggerPower: 6
+  upperIdleClip: {fileID: 0}
+  upperForwardClip: {fileID: 0}
+  upperBackwardClip: {fileID: 0}
+  upperLeftClip: {fileID: 0}
+  upperRightClip: {fileID: 0}
+  displayName: BAT
+  icon: {fileID: 21300000, guid: de3e89fe08e6b4d45ba8826fad4c6e46, type: 3}

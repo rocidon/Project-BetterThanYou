@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2ca280cc7d4e154fbb2f0e55218c21e, type: 3}
+  m_Name: LaserHelmet_Data
+  m_EditorClassIdentifier: Assembly-CSharp::ClaudeScript.WeaponDataSet
+  comboAttacks:
+  - clip: {fileID: -203655887218126122, guid: 99cb55035fa4f5849a6c294aa77dec63, type: 3}
+    damage: 10
+    part: 0
+    canMove: 1
+    projectile: {fileID: 11400000, guid: 633534dc1b90b224196bef78acddb4d8, type: 2}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0.3
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 0
+    invincibleTime: 0
+    lookSpeedMultiplier: 0.5
+    followCamera: 1
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 0}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 1704460790326969540, guid: 05eee9a0644620645a0a47564cf0913d, type: 3}
+    attackSound: {fileID: 11400000, guid: 1bece07f9b353084a8bdc3fdc10a40dd, type: 2}
+    hitSound: {fileID: 11400000, guid: 15269aa5b8e16e445a68b65e4ff0a2f9, type: 2}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 7084953300125597402, guid: 80cdb67bea6acd64e81738ba1ed16904, type: 3}
+    wallHitSound: {fileID: 11400000, guid: 4b2c2ac9824fea74e80b0290351d01f6, type: 2}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0.04
+  specialAttack:
+    clip: {fileID: 4061839508520268033, guid: 3e2bf240baf580b4ebe723e80c1c60f5, type: 3}
+    damage: 20
+    part: 0
+    canMove: 0
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 11400000, guid: 82ac3a33461486d4691586e0f6076931, type: 2}
+    energyCost: 0
+    cooldown: 10
+    cooldownStartsAtEnd: 1
+    durabilityCost: 0
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 0}
+    chargeEffect: {fileID: 1332994355308185461, guid: c4430f0ddef033746ae1e6d01d134bdf, type: 3}
+    hitEffect: {fileID: 0}
+    attackSound: {fileID: 11400000, guid: ee4e5432fbaeb37438c2778a4da76729, type: 2}
+    hitSound: {fileID: 11400000, guid: c89b65c034585b34ea59451c247df140, type: 2}
+    chargeSound: {fileID: 11400000, guid: 1d4e560139062bd48b49e1ee25014000, type: 2}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 0}
+    resistanceMultiplier: 1.3
+    staggerMultiplier: 3
+    hitStop: 0
+  jumpAttack:
+    clip: {fileID: 0}
+    damage: 10
+    part: 0
+    canMove: 1
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 0}
+    energyCost: 0
+    cooldown: 0
+    cooldownStartsAtEnd: 0
+    durabilityCost: 0
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 0}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    attackSound: {fileID: 0}
+    hitSound: {fileID: 0}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 0}
+    resistanceMultiplier: 1
+    staggerMultiplier: 1
+    hitStop: 0
+  jumpSpecialAttack:
+    clip: {fileID: -203655887218126122, guid: 3e2bf240baf580b4ebe723e80c1c60f5, type: 3}
+    damage: 15
+    part: 0
+    canMove: 0
+    projectile: {fileID: 0}
+    moveSpeedMultiplier: 1
+    knockbackSpeed: 0
+    dashSpeed: 0
+    dashDuration: 0
+    dashWallStunTime: 1
+    dashDirection: 0
+    airHover: 0
+    airHoverRiseSpeed: 0
+    slamSpeed: 0
+    dashOnPress: 0
+    shockwave: {fileID: 0}
+    beam: {fileID: 11400000, guid: f007e26745fd2d24b9346758de32d2a0, type: 2}
+    energyCost: 0
+    cooldown: 5
+    cooldownStartsAtEnd: 1
+    durabilityCost: 0
+    invincibleTime: 0
+    lookSpeedMultiplier: 1
+    followCamera: 0
+    cancelsCombo: 0
+    parry: {fileID: 0}
+    attackEffect: {fileID: 0}
+    chargeEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    attackSound: {fileID: 11400000, guid: b45e47b7a2ea87846bf670ab2a169888, type: 2}
+    hitSound: {fileID: 11400000, guid: c89b65c034585b34ea59451c247df140, type: 2}
+    chargeSound: {fileID: 0}
+    wallStunSound: {fileID: 0}
+    wallHitEffect: {fileID: 0}
+    wallHitSound: {fileID: 0}
+    resistanceMultiplier: 3
+    staggerMultiplier: 3
+    hitStop: 0
+  mount: 1
+  energyCapacity: 30
+  durabilityCapacity: 0
+  moveSpeedBonus: 0
+  staggerResistance: 5
+  staggerPower: 2
+  upperIdleClip: {fileID: 0}
+  upperForwardClip: {fileID: 0}
+  upperBackwardClip: {fileID: 0}
+  upperLeftClip: {fileID: 0}
+  upperRightClip: {fileID: 0}
+  displayName: LASER HELMET
+  icon: {fileID: 21300000, guid: 8fb7a3aa0c2d4e24c8ce350ed8eb907e, type: 3}
