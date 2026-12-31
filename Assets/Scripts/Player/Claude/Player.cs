@@ -493,7 +493,7 @@ namespace ClaudeScript
         }
 
         // Server. After damage. Staggered (stunTime > 0): hit stun, invincibility (stun + 0.1 s), Hit trigger (cancels the attack).
-        // Not staggered (stunTime 0): the current action goes on, no invincibility. Knockback in both cases (user decision 2026-12-26).
+        // Not staggered (stunTime 0): damage only. The current action goes on, no invincibility, no knockback (user decision 2026-12-31, was: knockback in both cases 2026-12-26).
         // No reaction if this hit was the killing blow (IsDead is set from the HP change).
         // knockbackOverride: knockback start speed of this attack (m/s). 0 = default knockbackSpeed
         // grantInvincible: false면 경직만 주고 피격 무적은 주지 않는다 (콤보 중간 타, 2026-12-29)
@@ -510,6 +510,12 @@ namespace ClaudeScript
                 hitInvincibleEndTime = grantInvincible ? Time.time + stunTime + invincibleExtraTime : Time.time;
                 activeParry = null; // hit from the side or back cuts the parry
                 playerBlendAnimator?.PlayHit(stunTime);
+            }
+
+            // 경직이 걸린 피격만 넉백한다 (2026-12-31 사용자 결정: 경직 없으면 데미지만)
+            if (stunTime <= 0f)
+            {
+                return;
             }
 
             Vector3 away = transform.position - sourcePosition;

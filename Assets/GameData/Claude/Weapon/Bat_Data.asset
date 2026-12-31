@@ -119,7 +119,7 @@ MonoBehaviour:
     durabilityCost: 15
     invincibleTime: 0
     lookSpeedMultiplier: 1
-    followCamera: 0
+    followCamera: 1
     cancelsCombo: 0
     parry: {fileID: 0}
     attackEffect: {fileID: 1800546907123701016, guid: d3067e59ee4e975448752eff8f5951cc, type: 3}
