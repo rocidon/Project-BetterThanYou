@@ -7,6 +7,7 @@
 ![URP](https://img.shields.io/badge/URP-17.3-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 
+[![시연 영상](https://img.youtube.com/vi/ZiilmxSaRkc/maxresdefault.jpg)](https://youtu.be/ZiilmxSaRkc)
 ![BetterThanYou 타이틀](Docs/Images/title.png)
 
 <table>
